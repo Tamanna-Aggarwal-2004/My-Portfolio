@@ -1,0 +1,47 @@
+/* SECTION */
+.projects-section {
+  padding: 5rem 1.5rem;
+}
+
+/* CONTAINER */
+.projects-container {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* HEADING */
+.projects-heading {
+  font-size: clamp(2rem, 5vw, 2.7rem);
+  text-align: center;
+  font-size: clamp(2rem, 4vw, 2.5rem);
+  font-weight: 800;
+  color: #f8fafc;
+  margin-bottom: 4rem;
+  opacity: 0.95;
+  letter-spacing: 0.1em;
+  animation: fadeUp 0.8s ease-out both;
+}
+
+
+
+/* SUBTEXT */
+.projects-subheading {
+  text-align: center;
+  font-size: 1rem;
+  color: #94a3b8;
+  margin-bottom: 3rem;
+}
+
+/* LIST (STACKED) */
+.projects-list {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem; /* space between cards */
+}
+
+/* RESPONSIVE */
+@media (max-width: 640px) {
+  .projects-section {
+    padding: 4rem 1.25rem;
+  }
+}

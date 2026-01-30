@@ -1,0 +1,83 @@
+/* SECTION */
+.contact-section {
+  padding: 5rem 1.5rem;
+}
+
+/* CONTAINER */
+.contact-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+/* HEADING */
+.contact-heading {
+  font-size: clamp(2rem, 4vw, 2.5rem);
+  font-weight: 800;
+  color: #f8fafc;
+  margin-bottom: 0.75rem;
+}
+
+/* SUBTEXT */
+.contact-subheading {
+  font-size: 1rem;
+  color: #94a3b8;
+  margin-bottom: 3rem;
+}
+
+/* GRID */
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+}
+
+/* CARD */
+.contact-card {
+  background-color: #1f2933;
+  border-radius: 18px;
+  padding: 2rem;
+  text-decoration: none;
+
+  transition: transform 0.25s ease;
+}
+
+/* SUBTLE HOVER */
+.contact-card:hover {
+  transform: translateY(-4px);
+}
+
+/* ICON */
+.contact-icon {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+/* TITLE */
+.contact-title {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #f8fafc;
+  margin-bottom: 0.5rem;
+}
+
+/* VALUE */
+.contact-value {
+  font-size: 0.9rem;
+  color: #22d3ee;
+  word-break: break-all;
+}
+
+/* FOOTER */
+.contact-footer {
+  margin-top: 3.5rem;
+  font-size: 0.85rem;
+  color: #64748b;
+}
+
+/* RESPONSIVE */
+@media (max-width: 640px) {
+  .contact-card {
+    padding: 1.5rem;
+  }
+}
